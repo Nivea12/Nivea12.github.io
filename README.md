@@ -177,7 +177,7 @@ https://trello.com/b/urZ9fk2y/safestreet-community-security-solution
 - Connect each login page to the relevant dashboard in the prototype.
 - Make the navigation between pages clear.
 
-  ![Sprint 1 Evidence](<sprint 2.png>)
+  ![Sprint 2 Evidence](<sprint 2.png>)
 
 
 ## User Story 3: Role-Based Dashboards
@@ -190,7 +190,7 @@ https://trello.com/b/urZ9fk2y/safestreet-community-security-solution
 - Design a security guard dashboard with a link to view assigned residents.
 - Connect the dashboard screens in the Figma prototype.
   
-  ![Sprint 1 Evidence](<sprint 3.png>)
+  ![Sprint 3 Evidence](<sprint 3.png>)
 
 
  ## User Story 4: Subscription Options
@@ -203,7 +203,7 @@ https://trello.com/b/urZ9fk2y/safestreet-community-security-solution
 - Design a subscription page for security guards.
 - Include navigation to the subscription pages in the prototype.
 
-![Sprint 1 Evidence](<sprint 4.png>)
+![Sprint 4 Evidence](<sprint 4.png>)
 
 
 
@@ -254,8 +254,8 @@ The product backlog contains the main features identified for the SafeStreet Com
 Creating the product backlog helped me understand how to identify and organise the main activities required for a project. I learned that community research is important because it helps identify the needs that should guide the proposed solution. I also understood that a product backlog provides an overview of the work that needs to be completed, from gathering information about users to designing and testing the prototype. This helped me understand the importance of planning project activities before moving into development.
 
 **Evidence** 
+![Product Backlog Evidence](<product backlog.png>)
 
-https://trello.com/b/urZ9fk2y/safestreet-community-security-solution
 
 
 ## 4. Sprint Backlog
@@ -272,7 +272,8 @@ The team worked on different project activities to develop the SafeStreet concep
 - Analyze interview responses.
 - Compile a report summarising the findings.
 
-**Status:** Trello checklist marked as complete.
+![Sprint 3 Evidence](<sprint 3.png>)
+
 
 ### Sprint 2: Crime and Security Landscape Analysis
 **Objective:** Understand local crime patterns and identify gaps in existing security measures.
@@ -285,7 +286,8 @@ The team worked on different project activities to develop the SafeStreet concep
 - Document gaps in current security coverage.
 - Present the findings to the team through Microsoft Teams.
 
-**Status:** Trello checklist marked as complete.
+![Sprint 3 Evidence](<sprint 3.png>)
+
 
 ### Sprint 3: Define Target User Personas
 
@@ -298,7 +300,8 @@ The team worked on different project activities to develop the SafeStreet concep
 - Create a persona for community patrollers and security guards.
 - Check the personas against the community interview findings.
 
-**Status:** Trello checklist marked as complete.
+  ![Sprint 3 Evidence](<sprint 3.png>)
+
 
 ### Sprint 4: Design Low-Fidelity Wireframes
 
@@ -311,7 +314,8 @@ The team worked on different project activities to develop the SafeStreet concep
 - Sketch the patrol tracking map screen.
 - Sketch the subscription and payment screen.
 
-**Status:** Trello checklist marked as complete.
+ ![Sprint 3 Evidence](<sprint 3.png>)
+
 
 ### Sprint 5: Design High-Fidelity UI Mockups
 
