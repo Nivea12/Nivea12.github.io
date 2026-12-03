@@ -166,7 +166,7 @@ https://trello.com/b/urZ9fk2y/safestreet-community-security-solution
 - Provide separate registration options for administrators, residents, and security guards.
 - Link the registration options to the relevant login pages.
 
-  ![Sprint 1 Evidence](<sprint 1.png>)
+  ![story 1 Evidence](<story 1.png>)
 
 ### User Story 2: User Login
 
@@ -177,7 +177,7 @@ https://trello.com/b/urZ9fk2y/safestreet-community-security-solution
 - Connect each login page to the relevant dashboard in the prototype.
 - Make the navigation between pages clear.
 
-  ![Sprint 2 Evidence](<sprint 2.png>)
+  ![story 2 Evidence](<story 2.png>)
 
 
 ## User Story 3: Role-Based Dashboards
