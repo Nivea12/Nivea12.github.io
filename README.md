@@ -272,7 +272,7 @@ The team worked on different project activities to develop the SafeStreet concep
 - Analyze interview responses.
 - Compile a report summarising the findings.
 
-![Sprint 3 Evidence](<sprint 3.png>)
+![Sprint 1 Evidence](<sprint 1.png>)
 
 
 ### Sprint 2: Crime and Security Landscape Analysis
@@ -286,7 +286,7 @@ The team worked on different project activities to develop the SafeStreet concep
 - Document gaps in current security coverage.
 - Present the findings to the team through Microsoft Teams.
 
-![Sprint 3 Evidence](<sprint 3.png>)
+![Sprint 2 Evidence](<sprint 2.png>)
 
 
 ### Sprint 3: Define Target User Personas
@@ -300,7 +300,7 @@ The team worked on different project activities to develop the SafeStreet concep
 - Create a persona for community patrollers and security guards.
 - Check the personas against the community interview findings.
 
-  ![Sprint 2 Evidence](<sprint 3.png>)
+  ![Sprint 3 Evidence](<sprint 3.png>)
 
 
 ### Sprint 4: Design Low-Fidelity Wireframes
