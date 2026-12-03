@@ -142,10 +142,16 @@ The team made decisions through discussion. We shared our ideas and considered d
 
  ### My Individual Contribution and Reflection
 
- My role in the project was writing and documentation. I worked with Zanele Mjayezi to gather information, record project activities, and ensure that the information was accurate and relevant to our objectives.
-One challenge I experienced was determining whether the information we collected was relevant to the project. Sometimes information initially appeared useful, but after examining it more closely, I realized it did not directly address our needs. When I was uncertain, I consulted my teammates for clarification. This experience taught me the importance of evaluating information carefully, communicating with team members, and asking questions rather than making assumptions. It also helped me improve my documentation and critical thinking skills.
+My role in the project was writing and documentation. I worked with Zanele Mjayezi to gather information, record project activities, and ensure that the information was accurate and relevant to our objectives.
+
+One challenge I experienced was determining whether the information we collected was relevant to the project. Sometimes information initially appeared useful, but after examining it more closely, I realized it did not directly address our needs. When I was uncertain, I consulted my teammates for clarification.
+
+This experience taught me the importance of evaluating information carefully, communicating with team members, and asking questions rather than making assumptions. It also helped me improve my documentation and critical thinking skills. Working with the team also showed me how collaboration and clear responsibilities contribute to achieving a shared objective.
+
 
 **Project Evidence**
+![SafeStreet Figma User Stories](images/user-stories.png)
+
 https://trello.com/b/urZ9fk2y/safestreet-community-security-solution
  https://www.figma.com/make/K8QAp8vivUAlm13n6HBn0z/SafeStreet-Wireframes?t=x9ohSgF8nm7fo3s5-1
  https://safe-street-sigma.vercel.app/
@@ -159,8 +165,10 @@ https://trello.com/b/urZ9fk2y/safestreet-community-security-solution
 - Design the registration page.
 - Provide separate registration options for administrators, residents, and security guards.
 - Link the registration options to the relevant login pages.
+  
+  ![SafeStreet Figma User Stories](story 1.png)
 
-**Status:** Included in the Figma prototype.
+
 
 ### User Story 2: User Login
 
@@ -171,7 +179,8 @@ https://trello.com/b/urZ9fk2y/safestreet-community-security-solution
 - Connect each login page to the relevant dashboard in the prototype.
 - Make the navigation between pages clear.
 
-**Status:** Included in the Figma prototype.
+  ![SafeStreet Figma User Stories](story 2.png)
+
 
 ## User Story 3: Role-Based Dashboards
 
@@ -182,8 +191,9 @@ https://trello.com/b/urZ9fk2y/safestreet-community-security-solution
 - Design a resident dashboard with a link to view the assigned security guard.
 - Design a security guard dashboard with a link to view assigned residents.
 - Connect the dashboard screens in the Figma prototype.
+- 
+  ![SafeStreet Figma User Stories](story 3.png)
 
- **Status:** Included in the Figma prototype.
 
  ## User Story 4: Subscription Options
 
@@ -195,12 +205,15 @@ https://trello.com/b/urZ9fk2y/safestreet-community-security-solution
 - Design a subscription page for security guards.
 - Include navigation to the subscription pages in the prototype.
 
- **Status:** Included in the Figma prototype.
+![SafeStreet Figma User Stories](story 4.png)
+
+
 
 ### Reflection
 Writing these user stories helped me understand how to describe a project from the user's perspective. Breaking each story into smaller tasks also helped us identify the screens and navigation needed for the    prototype. The user stories were based on the features our team designed in Figma.
 
 **Evidence:**
+ https://www.figma.com/make/K8QAp8vivUAlm13n6HBn0z/SafeStreet-Wireframes?t=x9ohSgF8nm7fo3s5-1
 
 ## 3. Product Backlog
 The product backlog contains the main features identified for the SafeStreet Community Security Solutions project. Features were prioritised according to their importance to the proposed solution and the needs identified during community research.
@@ -240,9 +253,11 @@ The product backlog contains the main features identified for the SafeStreet Com
    - Document the proposed colours, typography, spacing, reusable components, and icons.
 
 ### Reflection
+Creating the product backlog helped me understand how to identify and organise the main activities required for a project. I learned that community research is important because it helps identify the needs that should guide the proposed solution. I also understood that a product backlog provides an overview of the work that needs to be completed, from gathering information about users to designing and testing the prototype. This helped me understand the importance of planning project activities before moving into development.
 
-Creating the product backlog helped me understand how to identify the main activities needed for a project and organise them into manageable items. I learned that community research helps guide which features and activities are important. I also understood how the backlog provides an overview of the work needed to develop the proposed SafeStreet solution.
+**Evidence** 
 
+https://trello.com/b/urZ9fk2y/safestreet-community-security-solution
 
 
 ## 4. Sprint Backlog
@@ -354,9 +369,15 @@ The team worked on different project activities to develop the SafeStreet concep
 
 ### Reflection
 
-The sprint backlog helped me understand how a large project can be divided into smaller tasks and organised into manageable stages. Using Trello helped the team identify responsibilities and monitor progress. I learned that planning and communication are important for keeping the project organised and helping team members work towards the same objectives.
+Working with the sprint backlog helped me understand how project activities can be divided into smaller stages with specific objectives and tasks. I learned how Trello can be used to organise activities, assign responsibilities and monitor progress. I also realised that communication and teamwork are important throughout each sprint because members need to share updates and work towards completing the planned activities. This experience improved my understanding of Agile project planning and task management.
 
-https://www.figma.com/make/K8QAp8vivUAlm13n6HBn0z/SafeStreet-Wireframes?t=PGS5oKGckTzPA03Q-1
+**Evidence**
+
+The Trello board provides evidence of the sprint activities and tasks organised during the SafeStreet project. It was used to track project activities and monitor progress.
+
+ https://trello.com/b/urZ9fk2y/safestreet-community-security-solution
+ https://www.figma.com/make/K8QAp8vivUAlm13n6HBn0z/SafeStreet-Wireframes?t=x9ohSgF8nm7fo3s5-1
+
 
 
 ## 5. Agile Logbook
@@ -400,6 +421,17 @@ The logbook summarizes the main activities carried out during the SafeStreet pro
 **Activity:** The team used Trello to organize project tasks, identify responsibilities, and monitor progress. At first, we were unsure how to use the platform, but our lecturer guided us.
 
 **Outcome:** We learned how to use Trello to organize our work and mark tasks as complete after agreeing that the work had been completed.
+
+**Evidence**
+
+
+### Reflection
+
+Keeping the Agile Logbook helped me understand the sequence of activities carried out during the SafeStreet project, from community research to documentation and prototype design. I learned the importance of recording project activities and outcomes so that progress can be tracked. Reflecting on these activities also helped me recognise my contribution to the project and the importance of communication and collaboration with my teammates.
+
+
+
+
 
 ### Reflection
 
