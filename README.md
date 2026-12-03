@@ -190,7 +190,7 @@ https://trello.com/b/urZ9fk2y/safestreet-community-security-solution
 - Design a security guard dashboard with a link to view assigned residents.
 - Connect the dashboard screens in the Figma prototype.
   
-  ![Sprint 3 Evidence](<sprint 3.png>)
+  ![Story 3 Evidence](<story 3.png>)
 
 
  ## User Story 4: Subscription Options
@@ -203,7 +203,7 @@ https://trello.com/b/urZ9fk2y/safestreet-community-security-solution
 - Design a subscription page for security guards.
 - Include navigation to the subscription pages in the prototype.
 
-![Sprint 4 Evidence](<sprint 4.png>)
+![Story 4 Evidence](<story 4.png>)
 
 
 
