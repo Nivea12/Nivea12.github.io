@@ -300,7 +300,7 @@ The team worked on different project activities to develop the SafeStreet concep
 - Create a persona for community patrollers and security guards.
 - Check the personas against the community interview findings.
 
-  ![Sprint 3 Evidence](<sprint 3.png>)
+  ![Sprint 2 Evidence](<sprint 3.png>)
 
 
 ### Sprint 4: Design Low-Fidelity Wireframes
@@ -314,7 +314,7 @@ The team worked on different project activities to develop the SafeStreet concep
 - Sketch the patrol tracking map screen.
 - Sketch the subscription and payment screen.
 
- ![Sprint 3 Evidence](<sprint 3.png>)
+ ![Sprint 4 Evidence](<sprint 4.png>)
 
 
 ### Sprint 5: Design High-Fidelity UI Mockups
@@ -328,7 +328,8 @@ The team worked on different project activities to develop the SafeStreet concep
 - Design the notifications screen.
 - Apply SafeStreet brand colours, typography, and icons.
 
-**Status:** Trello checklist marked as complete.
+ ![Sprint 5 Evidence](<sprint 5.png>)
+
 
 ### Sprint 6: Build Interactive Clickable Prototype
 
@@ -341,7 +342,8 @@ The team worked on different project activities to develop the SafeStreet concep
 - Prepare the prototype for usability testing.
 - Document the prototype flow in the shared design file.
 
-**Status:** Trello checklist marked as complete.
+![Sprint 6 Evidence](<sprint 6.png>)
+
 
 **Sprint 7:** Conduct Usability Testing on the Prototype
 
@@ -354,7 +356,8 @@ The team worked on different project activities to develop the SafeStreet concep
 - Record usability issues and their severity.
 - Prioritise design improvements based on the findings.
 
-**Status:** Trello checklist marked as complete.
+ ![Sprint 7 Evidence](<sprint 7.png>)
+
 
 ### Sprint 8: Design System and UI Style Guide
 
@@ -367,7 +370,8 @@ The team worked on different project activities to develop the SafeStreet concep
 - Prepare the style guide for developer handover.
 - Review the style guide against the project presentation branding.
 
-**Status:** Trello checklist marked as complete.  
+![Sprint 8 Evidence](<sprint 8.png>)
+
 
 ### Reflection
 
@@ -432,12 +436,6 @@ The logbook summarizes the main activities carried out during the SafeStreet pro
 Keeping the Agile Logbook helped me understand the sequence of activities carried out during the SafeStreet project, from community research to documentation and prototype design. I learned the importance of recording project activities and outcomes so that progress can be tracked. Reflecting on these activities also helped me recognise my contribution to the project and the importance of communication and collaboration with my teammates.
 
 
-
-
-
-### Reflection
-
-Keeping the Agile Logbook helped me understand the sequence of activities carried out during the SafeStreet project, from community research to documentation and prototype design. I learned the importance of recording project activities and outcomes so that progress can be tracked. Reflecting on these activities also helped me recognise my contribution to the project and the importance of communication and collaboration with my teammates.
 
 
 
