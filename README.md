@@ -101,12 +101,13 @@ https://nivea12.github.io/Nivea12.github.io
   ## 1. Agile Team charter
 
   ### Project Objectives
+  The objective of the SafeStreet Community Security Solutions project was to explore community safety concerns and    develop a proposed solution based on the needs of residents. The team conducted community research, gathered feedback, and designed a mobile application prototype for administrators, residents, and security guards.
 
-  The objective of the SafeStreet Community Security Solutions project was to explore community safety concerns and develop a proposed solution based on the needs of residents. The team conducted community research, gathered feedback, and designed a mobile application prototype for administrators, residents, and security guards.
 
   ### Project Scope
+  The project focused on understanding community safety concerns and proposing SafeStreet as a possible solution. The team conducted research, gathered information about residents' needs, discussed feedback, and designed a mobile application prototype using Figma. The prototype included interfaces for administrators, residents, and security guards.
 
-The project focused on understanding community safety concerns and proposing SafeStreet as a possible solution. The team conducted research, gathered information about residents' needs, discussed feedback, and designed a mobile application prototype using Figma. The prototype included interfaces for administrators, residents, and security guards. The project produced a visual prototype to demonstrate the proposed solution; it was not a fully functional application.
+The project produced a visual prototype to demonstrate the proposed solution. It was not a fully functional application.
 
 
   ### Team members and Responsibilities
@@ -115,14 +116,20 @@ The project focused on understanding community safety concerns and proposing Saf
   - **Zanele Mjayezi - Researcher**: Conducted research, led community interviews, and helped gather information about community needs.
   - **Xiluva Makhuvele - Writer and Documentation**: Recorded project information, worked with the researcher to gather information, and checked that the documentation was accurate and relevant.
   - **Zanele Faith Mashifane - Designer**: Led the Figma prototype design while receiving ideas and contributions from the rest of the team.
+
+### Core values
+
+The team aimed to work together through collaboration, respect, accountability and communication. Each member contributed according to their assigned responsibilities while also sharing ideas and supporting other team members. These values helped the team work towards a shared project objective.
  
  ### Communication and Collaboration
+ 
+ The team communicated through WhatsApp group calls and Microsoft Teams meetings. These platforms allowed us to share updates, discuss ideas, clarify responsibilities, and work together on project activities. Communication was important in ensuring that team members understood the project requirements and could contribute to the work.
 
- The team communicated through WhatsApp group calls and Microsoft Teams meetings. These platforms allowed us to share updates, discuss ideas, clarify responsibilities, and work together on project activities.
 
  ### Decision-Making
+ 
+The team made decisions through discussion. We shared our ideas and considered different options until we reached an agreement as a group. Team members were expected to contribute to discussions, communicate when they needed assistance, and work together towards completing the project activities.
 
- The team made decisions through discussion. We shared our ideas and considered different options until we reached an agreement as a group.
 
  ### Task Management
 
